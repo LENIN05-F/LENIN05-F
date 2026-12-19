@@ -1,6 +1,10 @@
 <h1 align="center">Hi, I'm Lenin 👋</h1>
 
-### Computer Science Engineering Student | Python | SQL | AI/ML | Software Development
+<h3 align="center">
+
+  Computer Science Engineering Student | Python | SQL | AI/ML | Software Development
+
+</h3>
 
 I’m a Computer Science Engineering student passionate about technology, problem-solving, and building practical applications.
 
