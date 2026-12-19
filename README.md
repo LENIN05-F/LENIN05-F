@@ -1,60 +1,71 @@
 Hi, I’m Lenin 👋
 
-Computer Science Engineering Student | Aspiring AI/ML & Software Developer
+Computer Science Engineering Student | Python | SQL | AI/ML | Software Development
 
-I’m a Computer Science Engineering student interested in building practical software solutions using Python, AI, and machine learning.
+I’m a Computer Science Engineering student passionate about technology, problem-solving, and building practical applications.
 
-I enjoy learning new technologies, solving problems, and turning ideas into working applications.
+I enjoy exploring AI and machine learning, developing software solutions, and continuously improving my technical skills.
+
+⸻
+
+🚀 About Me
+
+* 🎓 B.Tech Computer Science Engineering Student
+* 💻 Interested in Python, AI/ML, and Software Development
+* 🤖 Exploring Machine Learning and intelligent applications
+* 📊 Interested in Data Analytics and solving real-world problems
+* 🌱 Always learning and building new things
+
+⸻
+
+🛠️ Tech Stack
+
+Languages
+
+Libraries & Frameworks
+
+Tools & Platforms
+
+⸻
 
 🚀 Featured Projects
 
 1. Intelligent Traffic Management System
 
-* Machine learning-based vehicle detection and intelligent traffic management.
-* Built using YOLOv8, OpenCV, and Python.
+An intelligent traffic management application using computer vision and vehicle detection.
+
+* Vehicle detection using YOLOv8.
+* Image and video processing using OpenCV.
+* Python-based traffic management logic.
 * Deployed using Streamlit.
 
-🔗 Live Demo
+🔗 Live Demo: Try the Application
 
-🔗 Source Code
+🔗 Source Code: View on GitHub
 
 2. Lex-Tool
 
-* C programming project.
+A C programming project focused on lexical analysis concepts.
 
-🔗 View Repository
+🔗 Source Code: View Repositories
 
-🛠️ Technologies & Tools
-
-* Languages: Python, C, SQL
-* AI / Machine Learning: YOLOv8, Machine Learning
-* Libraries: OpenCV
-* Tools: Git, GitHub, VS Code, Streamlit
-
-📚 Currently Learning
-
-* Artificial Intelligence and Machine Learning
-* Data Analytics
-* Software Development
-* Problem Solving
+⸻
 
 📊 GitHub Statistics
 
 ⸻
 
-Always learning. Always building. Always improving.
+🌱 Currently Learning
 
-<!--
-**LENIN05-F/LENIN05-F** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+* Machine Learning
+* Data Analytics
+* Python Development
+* Software Engineering
 
-Here are some ideas to get you started:
+⸻
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🤝 Connect With Me
+
+⸻
+
+⭐ Always learning. Always building. Always improving.
