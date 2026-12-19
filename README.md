@@ -65,10 +65,12 @@ A C programming project focused on lexical analysis concepts.
 
 📊 GitHub Statistics
 
-## 📊 GitHub Statistics
+## 📊 Most Used Languages
 
 <p align="center">
+
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LENIN05-F&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+
 </p>
 
 ⸻
