@@ -75,17 +75,27 @@ A C programming project focused on lexical analysis concepts.
 
 ⸻
 
-🌱 Currently Learning
+## 🌱 Currently Learning
 
-* Machine Learning
-* Data Analytics
-* Python Development
-* Software Engineering
-
-⸻
-
-🤝 Connect With Me
+- Python for problem-solving and development
+- SQL and Database Management
+- Machine Learning and Artificial Intelligence
+- Data Analytics and Visualization
+- Software Development and Git
 
 ⸻
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/LENIN05-F">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+---
 
 ⭐ Always learning. Always building. Always improving.
