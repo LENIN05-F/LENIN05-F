@@ -1,6 +1,6 @@
 # Hi, I’m Lenin 👋
 
-Computer Science Engineering Student | Python | SQL | AI/ML | Software Development
+### Computer Science Engineering Student | Python | SQL | AI/ML | Software Development
 
 I’m a Computer Science Engineering student passionate about technology, problem-solving, and building practical applications.
 
