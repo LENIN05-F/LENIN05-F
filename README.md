@@ -1,4 +1,4 @@
-# Hi, I’m Lenin 👋
+<h1 align="center">Hi, I'm Lenin 👋</h1>
 
 ### Computer Science Engineering Student | Python | SQL | AI/ML | Software Development
 
