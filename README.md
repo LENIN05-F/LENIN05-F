@@ -1,4 +1,4 @@
-Hi, I’m Lenin 👋
+# Hi, I’m Lenin 👋
 
 Computer Science Engineering Student | Python | SQL | AI/ML | Software Development
 
@@ -8,7 +8,7 @@ I enjoy exploring AI and machine learning, developing software solutions, and co
 
 ⸻
 
-🚀 About Me
+## 🚀 About Me
 
 * 🎓 B.Tech Computer Science Engineering Student
 * 💻 Interested in Python, AI/ML, and Software Development
@@ -40,9 +40,9 @@ I enjoy exploring AI and machine learning, developing software solutions, and co
 
 ⸻
 
-🚀 Featured Projects
+## 🚀 Featured Projects
 
-1. Intelligent Traffic Management System
+### 1. Intelligent Traffic Management System
 
 An intelligent traffic management application using computer vision and vehicle detection.
 
@@ -55,7 +55,7 @@ An intelligent traffic management application using computer vision and vehicle 
 
 🔗 Source Code: View on GitHub
 
-2. Lex-Tool
+### 2. Lex-Tool
 
 A C programming project focused on lexical analysis concepts.
 
@@ -63,7 +63,7 @@ A C programming project focused on lexical analysis concepts.
 
 ⸻
 
-📊 GitHub Statistics
+##📊 GitHub Statistics
 
 ## 📊 Most Used Languages
 
