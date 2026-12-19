@@ -67,9 +67,7 @@ A C programming project focused on lexical analysis concepts.
 
 ⸻
 
-##📊 GitHub Statistics
-
-## 📊 Most Used Languages
+## 📊 GitHub Statistics
 
 <p align="center">
 
